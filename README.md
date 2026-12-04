@@ -1,9 +1,5 @@
 # Flappy Bird — Java 2D Arcade Game
 
-[https://img.shields.io/badge/Java-JDK%208%2B-ED8B00?style=flat&logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/GUI-Swing%20%26%20AWT-007396?style=flat]
-[https://img.shields.io/badge/Audio-Java%20Sound%20API-4CAF50?style=flat]
-
 A classic 2D **Flappy Bird** desktop arcade game built entirely with **Core Java**, **Java Swing**, **AWT**, and the **Java Sound API**—requiring zero external dependencies. The game includes a pre-game login interface with a password visibility toggle, smooth 60 FPS physics, procedurally positioned pipes, real-time scoring, collision detection, and looping background music.
 
 ---
